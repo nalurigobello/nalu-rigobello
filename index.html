@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:image" content="midia/nalu-hero.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Cpath fill='%23702638' d='M-1.2-11h2.4L.7-2.4 6.9-8.6 8.6-6.9 2.4-.7 11-1.2v2.4L2.4.7l6.2 6.2-1.7 1.7L.7 2.4 1.2 11h-2.4l.5-8.6-6.2 6.2-1.7-1.7 6.2-6.2-8.6.5v-2.4l8.6.5-6.2-6.2 1.7-1.7 6.2 6.2z'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="midia/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -23,11 +23,11 @@
 </script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="estrela" viewBox="-12 -12 24 24"><path fill="currentColor" d="M-1.2-11h2.4L.7-2.4 6.9-8.6 8.6-6.9 2.4-.7 11-1.2v2.4L2.4.7l6.2 6.2-1.7 1.7L.7 2.4 1.2 11h-2.4l.5-8.6-6.2 6.2-1.7-1.7 6.2-6.2-8.6.5v-2.4l8.6.5-6.2-6.2 1.7-1.7 6.2 6.2z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="estrela" viewBox="0 0 1321 1420"><path fill="currentColor" stroke="currentColor" stroke-width="30" stroke-linejoin="round" d="M700 8L815 430L1318 437L982 743L1308 1070L787 1015L628 1412L477 1015L8 1095L290 740L35 322L478 432Z"/></symbol></svg>
 
 <header class="topo">
-  <a class="marca" href="#inicio" data-logo>nalu<svg class="st"><use href="#estrela"/></svg></a>
-  <button class="abre" aria-expanded="false" aria-controls="menu">menu</button>
+  <a class="marca" href="#inicio" aria-label="Nalu, início"><img class="l-escuro" src="midia/logo-vinho.png" alt=""><img class="l-claro" src="midia/logo-claro.png" alt=""></a>
+  <button class="abre" aria-expanded="false" aria-controls="menu" aria-label="abrir menu"><svg class="st" aria-hidden="true"><use href="#estrela"/></svg></button>
   <nav id="menu" aria-label="Principal">
     <a href="#inicio">início</a><a href="#sobre">sobre mim</a><a href="#portfolio">portfólio</a><a href="#servicos">serviços</a><a href="#contato">contato</a>
   </nav>
@@ -38,6 +38,7 @@
 <section id="inicio" class="hero">
   <h1><span>Nalu</span> <span>Rigobello</span></h1>
   <figure class="foto hero-foto" data-foto="hero" data-rotulo="seu retrato principal (vertical)"></figure>
+  <img class="selo selo-hero" src="midia/simbolo-pisca.png" alt="">
   <div class="hero-texto">
     <p class="oficio">Videomaker &amp; Storymaker</p>
     <p class="assinatura">“ideias demais pra uma pessoa só.”</p>
@@ -122,6 +123,7 @@
 </section>
 
 <section id="contato" class="contato">
+  <img class="selo selo-contato" src="midia/simbolo-sorriso.png" alt="Símbolo da Nalu">
   <svg class="st" aria-hidden="true"><use href="#estrela"/></svg>
   <h2>Ainda tenho muita moda pra inventar. <em>E a próxima pode ser com você.</em></h2>
   <a class="botao claro" href="https://wa.me/5516994024286" data-zap="Oi, Nalu! Conheci seu trabalho pelo site e gostaria de saber mais sobre seus serviços.">bora criar?</a>
@@ -131,6 +133,7 @@
 <div id="estrategia-de-stories" class="pagina" hidden>
 <section class="estrategia">
   <p><a class="elo" href="#servicos">← voltar ao site</a></p>
+  <img class="selo selo-pagina" src="midia/simbolo-pisca.png" alt="">
   <h2>estratégia <em>de stories.</em></h2>
   <p class="intro">Tudo pensado para manter o Instagram ativo: criar ideias, engajar o público e gerar desejo. Um exemplo do que faço para o Restaurante Casa Verde, onde gravo o cardápio todos os dias.</p>
   <div class="stories">
@@ -149,6 +152,7 @@
 <div id="direcao-criativa" class="pagina" hidden>
 <section class="estrategia">
   <p><a class="elo" href="#servicos">← voltar ao site</a></p>
+  <img class="selo selo-pagina" src="midia/simbolo-pisca.png" alt="">
   <h2>direção <em>criativa.</em></h2>
   <p class="intro">Vídeo corporativo para a RP Fisioterapia, sobre o RPC, Método de Controle Corporal.</p>
   <div class="stories">
@@ -159,6 +163,7 @@
 <div id="cobertura-de-eventos" class="pagina" hidden>
 <section class="estrategia">
   <p><a class="elo" href="#servicos">← voltar ao site</a></p>
+  <img class="selo selo-pagina" src="midia/simbolo-pisca.png" alt="">
   <h2>cobertura <em>de eventos.</em></h2>
   <p class="intro">Fotos e stories feitos para quem está lá reviver e para quem não foi sentir um pouco.</p>
   <h3 class="evento">Flashback Ride · Life Cycle</h3>
@@ -215,8 +220,9 @@
 </main>
 
 <footer>
+  <img class="logo-rodape" src="midia/logo-completo.png" alt="Nalu, vídeos criativos">
   <p>Nalu Rigobello — Videomaker &amp; Storymaker</p>
-  <p><em>ideias demais pra uma pessoa só. ✷</em></p>
+  <p><em>ideias demais pra uma pessoa só. <svg class="st" aria-hidden="true"><use href="#estrela"/></svg></em></p>
 </footer>
 
 <a class="flutua" href="https://wa.me/5516994024286" data-zap="Oi, Nalu! Conheci seu trabalho pelo site e gostaria de saber mais sobre seus serviços." aria-label="Conversar no WhatsApp">whatsapp <svg class="st"><use href="#estrela"/></svg></a>

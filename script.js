@@ -63,7 +63,7 @@
 
   /* menu */
   const abre = $(".abre");
-  const menu = aberto => { document.body.classList.toggle("menu-aberto", aberto); abre.setAttribute("aria-expanded", aberto); abre.textContent = aberto ? "fechar" : "menu"; };
+  const menu = aberto => { document.body.classList.toggle("menu-aberto", aberto); abre.setAttribute("aria-expanded", aberto); abre.setAttribute("aria-label", aberto ? "fechar menu" : "abrir menu"); };
   abre.addEventListener("click", () => menu(abre.getAttribute("aria-expanded") !== "true"));
   $$("#menu a").forEach(a => a.addEventListener("click", () => menu(false)));
   addEventListener("keydown", e => { if (e.key === "Escape") menu(false); });

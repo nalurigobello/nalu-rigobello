@@ -10,7 +10,7 @@ const CONTEUDO = {
 
   fotos: {
     hero: "midia/nalu-hero.jpg", sobre1: "midia/espelho.jpg", sobre2: "midia/cafe.jpg", sobre3: "midia/prato.jpg",
-    videomaker: "", storymaker: "midia/personagens.jpg", estrategia: "midia/salgados.jpg", fotografia: "midia/fr-risos.jpg", direcao: "midia/rp-capa.jpg"
+    videomaker: "", storymaker: "midia/personagens.jpg", estrategia: "midia/capa-estrategia.jpg", fotografia: "midia/fr-risos.jpg", direcao: "midia/rp-capa.jpg"
   },
 
   /* Cada bloco é um projeto.

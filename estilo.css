@@ -135,3 +135,15 @@ footer em{font-style:normal}
 .fotos-evento{display:grid;gap:12px;margin-block:28px 40px;max-width:900px}.fotos-evento img{width:100%;height:auto;display:block}
 @media(min-width:700px){.fotos-evento{grid-template-columns:1fr 1fr}.fotos-evento img:first-child{grid-column:1/-1}}
 .fotos-evento.retratos{grid-template-columns:1fr 1fr;max-width:700px}.fotos-evento.retratos img{aspect-ratio:3/4;object-fit:cover}.fotos-evento.retratos img:first-child{grid-column:auto}
+
+/* símbolos da marca */
+.marca{display:block;line-height:0}.marca img{height:46px;width:auto}.marca .l-claro,.menu-aberto .marca .l-escuro{display:none}.menu-aberto .marca .l-claro{display:block}
+.abre{width:48px;height:48px;padding:8px;background:none;border:0;color:var(--vinho);cursor:pointer}.abre .st{width:32px;height:32px;display:block;transition:transform .5s}
+.menu-aberto .abre{color:#AFC9E7}.menu-aberto .abre .st{transform:rotate(90deg)}
+@media(min-width:860px){.abre{display:none}}
+.selo{display:block;width:120px;height:auto}
+.hero .selo-hero{width:110px;justify-self:end;margin-top:-84px;margin-right:-6px;position:relative;z-index:2;pointer-events:none}
+@media(min-width:860px){.hero .selo-hero{position:absolute;right:var(--lado);top:24px;margin:0}.hero{position:relative}}
+.contato .selo-contato{width:150px;margin:0 auto 24px 0}
+.estrategia .selo-pagina{width:96px;margin:24px 0 0}
+footer .logo-rodape{width:170px;height:auto;display:block;margin:0 auto 24px}
