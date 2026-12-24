@@ -147,3 +147,5 @@ footer em{font-style:normal}
 .contato .selo-contato{width:150px;margin:0 auto 24px 0}
 .estrategia .selo-pagina{width:96px;margin:24px 0 0}
 footer .logo-rodape{width:170px;height:auto;display:block;margin:0 auto 24px}
+#falas .print{display:block;width:100%;max-width:560px;height:auto;margin:0 0 16px}
+#falas .print{border-radius:14px}

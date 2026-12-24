@@ -61,5 +61,10 @@ const CONTEUDO = {
   },
 
   /* Só depoimentos reais. Ex.: { texto: "...", nome: "...", marca: "..." } */
-  depoimentos: []
+  depoimentos: [
+    { imagem: "midia/dep-4.jpg", texto: "Eu tô emocionada com o vídeo. Obrigada por fazer parte de todos os momentos especiais." },
+    { imagem: "midia/dep-1.jpg", texto: "Muito obrigada por tudo, seu trabalho é impecável, ano que vem estaremos juntas novamente para novas realizações." },
+    { imagem: "midia/dep-2.jpg", texto: "Ficou muito bom. Uau, você é maravilhosa! Eu amei, ficou tão natural." },
+    { imagem: "midia/dep-3.jpg", texto: "Adorei, Ana! Muito obrigada." }
+  ]
 };

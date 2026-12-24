@@ -59,7 +59,7 @@
   else C.investimento.itens.forEach(i => { const li = novo("li"); li.append(novo("span", "", i.servico), novo("b", "", i.preco || "sob consulta")); $("#precos").append(li); });
   const falas = $("#falas");
   if (!C.depoimentos.length) falas.append(novo("p", "espera", "Em breve, as palavras de quem viveu essa experiência."));
-  else C.depoimentos.forEach(d => { const q = novo("blockquote"); q.append(novo("p", "", `“${d.texto}”`), novo("cite", "", [d.nome, d.marca].filter(Boolean).join(", "))); falas.append(q); });
+  else C.depoimentos.forEach(d => { if (d.imagem) { const i = imagem(d.imagem, "Mensagem de cliente: " + d.texto, true); i.className = "print"; falas.append(i); return; } const q = novo("blockquote"); q.append(novo("p", "", `“${d.texto}”`), novo("cite", "", [d.nome, d.marca].filter(Boolean).join(", "))); falas.append(q); });
 
   /* menu */
   const abre = $(".abre");
