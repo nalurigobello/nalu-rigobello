@@ -1,0 +1,17 @@
+SITE NALU RIGOBELLO
+
+COMO ADICIONAR SEU CONTEÚDO
+1. Coloque fotos e vídeos na pasta "midia" (nomes sem espaços nem acentos).
+2. Abra "conteudo.js" e escreva o caminho, ex.: hero: "midia/retrato.jpg"
+3. Para um novo projeto, copie uma linha de "projetos" e preencha.
+   Os projetos aparecem na ordem da lista.
+
+TAMANHOS RECOMENDADOS
+- Fotos: JPG ou WebP, até 1600 px no lado maior, menos de 400 KB.
+- Vídeos: MP4 (H.264), 1080x1920 para vertical, de preferência menos de 15 MB.
+- Capa: sempre coloque uma capa nos vídeos.
+
+PARA PUBLICAR (ex.: Vercel)
+Envie a pasta inteira como site estático. Não precisa de build.
+Depois de ter o endereço definitivo, vale cadastrar o site no Google Search Console
+e criar um Perfil da Empresa no Google para aparecer nas buscas locais.
